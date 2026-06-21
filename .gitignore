@@ -1,0 +1,5 @@
+rsphere
+*.o
+build/
+logs/*.log
+data/*.dat
